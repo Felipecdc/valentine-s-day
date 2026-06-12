@@ -62,16 +62,21 @@ export default function Home() {
           className="mb-6 w-44 sm:w-56 md:w-64"
         />
 
-        <h1 className="mb-10 text-2xl font-bold text-pink-700 sm:text-3xl">
-          Feliz dia dos namorados, meu amor! 💖
-        </h1>
+        <div className="flex flex-col mb-6">
+          <h1 className="text-2xl font-bold text-pink-700 sm:text-3xl">
+            Feliz dia dos namorados, meu amor! 💖
+          </h1>
+          <span className="text-xs font-bold text-pink-700">
+            E também 4 meses kkk
+          </span>
+        </div>
 
         <h1 className="mb-4 text-lg font-bold text-pink-700 sm:text-xl">
           Quer continuar namorando comigo?
         </h1>
 
         <p className="mb-8 text-sm text-pink-900 sm:text-base">
-          prometo continuar sendo fofo às vezes 😌
+          prometo continuar sendo fofo às vezes 😌 Tente dizer não para ver só.
         </p>
 
         <div className="relative flex min-h-[140px] w-full flex-col items-center justify-center gap-4 sm:flex-row">

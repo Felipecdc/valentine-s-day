@@ -42,12 +42,12 @@ export default function Home() {
         <img src="/yes.gif" alt="cute home" className="w-64 mb-6 rounded-md" />
 
         <h1 className="text-2xl font-bold text-pink-700 mb-4">
-          Sabia que vc ainda tem amor pela vida, né?! 😌
+          Eu sabia que vc ainda tem amor pela vida! 😌
         </h1>
 
         <p className="text-sm text-pink-900 mb-10">
           Vc na sabe o quão especial é para mim, e eu quero continuar fazendo vc
-          feliz. Te amo muito! 💖 E na ri do meu na
+          feliz. Te amo muito! 💖 E não ri do meu na ou do que eu feiz kkk
         </p>
 
         <div className="flex items-center justify-center gap-4 min-w-40 max-h-16.75">
